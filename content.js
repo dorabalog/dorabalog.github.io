@@ -14,7 +14,7 @@ const SITE = {
 
   // Bio: one string per paragraph.
   bio: [
-    "Dora is a PhD Candidate in Biomedical Engineering at Boston University. Her research focuses on validating statistical methods against biophysically detailed compartmental models. She also serves as the President of BU's Graduate Women in Science and Engineering (GWISE) and hosts the Neurophotonics Podcast.",
+    "Dora is a PhD Candidate in Biomedical Engineering at Boston University. Her research focuses on validating statistical methods against biophysically detailed compartmental models of the brain. She also serves as the President of BU's Graduate Women in Science and Engineering (GWISE) and hosts the Neurophotonics Podcast.",
   ],
 
   // Links in the header. Leave "" to hide one.
