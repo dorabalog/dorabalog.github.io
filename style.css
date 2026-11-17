@@ -1,23 +1,14 @@
+/* Dark theme for every visitor, regardless of their device setting. */
 :root {
-  --bg: #fbfbf9;
-  --surface: #ffffff;
-  --text: #1c1f1e;
-  --muted: #5f6664;
-  --line: #e4e6e3;
-  --accent: #0f6b5c;
-  --accent-soft: #e6f1ee;
+  color-scheme: dark;
+  --bg: #121514;
+  --surface: #1a1e1d;
+  --text: #e8ebe9;
+  --muted: #9aa3a0;
+  --line: #2a302e;
+  --accent: #5cc3ad;
+  --accent-soft: #1d2d29;
   --radius: 12px;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #121514;
-    --surface: #1a1e1d;
-    --text: #e8ebe9;
-    --muted: #9aa3a0;
-    --line: #2a302e;
-    --accent: #5cc3ad;
-    --accent-soft: #1d2d29;
-  }
 }
 
 * { box-sizing: border-box; }
