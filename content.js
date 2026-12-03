@@ -275,6 +275,18 @@ const CERTIFICATIONS = [
 // Newest first.
 const NEWS = [
   {
+    date: "Nov 2026",
+    title: "GWISE 2026 Keynote with Dr. Mary Lou Jepsen",
+    source: "Graduate Women in Science and Engineering (GWISE) at BU",
+    url: "",
+    thumbnail: "images/news/gwise-keynote-2026.jpg",
+    links: [
+      { label: "LinkedIn post", url: "https://lnkd.in/p/gCBVV-QG" },
+      { label: "LinkedIn post", url: "https://lnkd.in/p/gyU-m6_Y" },
+      { label: "LinkedIn post", url: "https://lnkd.in/p/gYx7rVwy" },
+    ],
+  },
+  {
     date: "Sep 2026",
     title: "Catalyst Summit 2026",
     source: "BU College of Engineering",
