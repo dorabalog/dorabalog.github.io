@@ -276,7 +276,7 @@ const CERTIFICATIONS = [
 const NEWS = [
   {
     date: "Nov 2026",
-    title: "GWISE 2026 Keynote with Dr. Mary Lou Jepsen",
+    title: "Moderated the GWISE 2026 Keynote fireside chat with Dr. Mary Lou Jepsen",
     source: "Graduate Women in Science and Engineering (GWISE) at BU",
     url: "",
     thumbnail: "images/news/gwise-keynote-2026.jpg",
