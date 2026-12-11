@@ -256,6 +256,13 @@ const AWARDS = [
 // "In progress" while you're taking them, "Completed" when done.
 const CERTIFICATIONS = [
   {
+    title: "Basic Patent Law Virtual Course",
+    issuer: "Morrison Foerster LLP · GSAS Harvard Biotech Club",
+    date: "Nov 2026",
+    status: "Completed",
+    url: "images/certificates/basic-patent-law-2026.jpg",
+  },
+  {
     title: "Certificate of Recognition: Judge, ABRCMS 2025",
     issuer: "RocketJudge · Annual Biomedical Research Conference for Minoritized Scientists",
     date: "Nov 2025",
