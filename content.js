@@ -259,7 +259,7 @@ const CERTIFICATIONS = [
     title: "Basic Patent Law Virtual Course",
     issuer: "Morrison Foerster LLP · GSAS Harvard Biotech Club",
     date: "Nov 2026",
-    status: "Completed",
+    status: "",
     url: "images/certificates/basic-patent-law-2026.jpg",
   },
   {
